@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#101411</color>
+    <color name="card">#1A211C</color>
+    <color name="primary">#B7F36B</color>
+    <color name="primary_dark">#9BD955</color>
+    <color name="secondary">#24372B</color>
+    <color name="text_secondary">#A4AEA5</color>
+    <color name="white">#F2F5F0</color>
+    <color name="border">#2A332C</color>
+    <color name="divider">#26302A</color>
+    <color name="pitch_line">#2B4232</color>
+    <color name="accent_yellow">#E8C65A</color>
+    <color name="form_loss">#E2604E</color>
+</resources>
